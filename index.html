@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TallyHomes | Multifamily Real Estate Investments</title>
+  <meta name="description" content="TallyHomes is a private real estate investment firm focused on acquiring and holding high-quality multifamily properties. Partner with us for future opportunities.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+    
+    :root {
+      --navy: #0F2942;
+    }
+    
+    body {
+      font-family: 'Inter', system_ui, sans-serif;
+    }
+    
+    .heading-font {
+      font-family: 'Space Grotesk', 'Inter', system_ui, sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+    }
+
+    .navy {
+      color: #0F2942;
+    }
+
+    .section-header {
+      font-size: 2rem;
+      line-height: 1.1;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+    }
+
+    .card {
+      transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+                  box-shadow 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+    }
+    
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+    }
+
+    .nav-link {
+      transition: color 0.1s ease;
+    }
+    
+    .nav-link:hover {
+      color: #0F2942;
+    }
+
+    .stat-number {
+      font-feature-settings: "tnum";
+    }
+
+    .logo-img {
+      height: 80px;
+      width: auto;
+    }
+
+    .prose {
+      max-width: 65ch;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <!-- Navigation -->
+  <nav class="bg-white border-b border-slate-100 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="flex items-center justify-between h-24">
+        <!-- Logo -->
+        <a href="#" class="flex-shrink-0 mr-8">
+          <img src="assets/logo-large.jpg" alt="TallyHomes" class="logo-img">
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-x-9 text-base font-medium">
+          <a href="#strategy" class="nav-link text-slate-600 hover:text-slate-900">Strategy</a>
+          <a href="#partnership" class="nav-link text-slate-600 hover:text-slate-900">Partnership</a>
+          <a href="#contact" class="nav-link text-slate-600 hover:text-slate-900">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-x-3">
+          <a href="#contact" 
+             class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 text-base font-semibold rounded-xl bg-[#0F2942] text-white hover:bg-[#0a1f32] transition-colors">
+            Partner With Us
+          </a>
+          
+          <!-- Mobile menu -->
+          <button id="mobile-menu-btn"
+                  class="md:hidden inline-flex items-center justify-center w-12 h-12 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-100">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t bg-white px-6 py-3">
+      <div class="flex flex-col gap-y-0.5 text-sm font-medium">
+        <a href="#strategy" class="py-2 text-slate-600">Strategy</a>
+        <a href="#partnership" class="py-2 text-slate-600">Partnership</a>
+        <a href="#contact" class="py-2 text-slate-600">Contact</a>
+        <a href="#contact" class="mt-1.5 inline-flex items-center justify-center px-5 py-2.5 text-base font-semibold rounded-xl bg-[#0F2942] text-white">Partner With Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="max-w-5xl mx-auto px-6 pt-6 pb-14">
+    <div class="max-w-3xl">
+      <h1 class="text-5xl md:text-6xl leading-[1.05] tracking-tighter font-semibold text-[#0F2942] mb-5">
+        Buy. Hold.<br>
+        Partner to scale.
+      </h1>
+      
+      <p class="max-w-lg text-xl text-slate-600 mb-8">
+        TallyHomes is a privately held firm acquiring and managing 
+        high-quality multifamily properties with a long-term, 
+        buy-and-hold strategy.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="#strategy" 
+           class="inline-flex items-center justify-center px-8 py-3 rounded-2xl border border-slate-300 hover:bg-white text-base font-semibold transition-colors">
+          Our approach
+        </a>
+        <a href="#contact" 
+           class="inline-flex items-center justify-center px-8 py-3 rounded-2xl bg-[#0F2942] text-white font-semibold text-base hover:bg-[#0a1f32] transition-colors">
+          Connect with us
+        </a>
+      </div>
+      
+      <p class="mt-5 text-xs tracking-widest text-slate-400 font-medium">PRIVATELY HELD • MULTIFAMILY • BUY &amp; HOLD</p>
+    </div>
+  </header>
+
+  <!-- Strategy Section -->
+  <section id="strategy" class="bg-white border-t border-b border-slate-100">
+    <div class="max-w-5xl mx-auto px-6 py-10">
+      <div class="max-w-xl mb-7">
+        <div class="uppercase text-xs tracking-[2px] font-semibold text-slate-400 mb-2">INVESTMENT PHILOSOPHY</div>
+        <h2 class="section-header navy md:text-[2.25rem]">A disciplined approach to multifamily ownership.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <!-- Card 1 -->
+        <div class="card bg-slate-50 border border-slate-100 rounded-3xl p-6">
+          <div class="w-10 h-10 rounded-2xl bg-[#0F2942] text-white flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 01-9 9 9 9 0 01-9-9 9 9 0 019-9 9 9 0 019 9z" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-lg tracking-tight mb-2">Buy &amp; Hold</h3>
+          <p class="text-slate-600 leading-snug text-[15px]">
+            We acquire properties with the intention of owning and operating them for the long term. 
+            Patient capital focused on sustainable cash flow and appreciation.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card bg-slate-50 border border-slate-100 rounded-3xl p-6">
+          <div class="w-10 h-10 rounded-2xl bg-[#0F2942] text-white flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 01-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-lg tracking-tight mb-2">Multifamily Focus</h3>
+          <p class="text-slate-600 leading-snug text-[15px]">
+            We specialize in multifamily assets because of durable demand, diversified income streams, 
+            and strong risk-adjusted returns across economic cycles.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card bg-slate-50 border border-slate-100 rounded-3xl p-6">
+          <div class="w-10 h-10 rounded-2xl bg-[#0F2942] text-white flex items-center justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2v0a2 2 0 01-2-2" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-lg tracking-tight mb-2">Hands-On Execution</h3>
+          <p class="text-slate-600 leading-snug text-[15px]">
+            Every deal is principal-led. We underwrite rigorously, manage directly, and maintain 
+            operational discipline from acquisition through hold.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership Section -->
+  <section id="partnership" class="max-w-5xl mx-auto px-6 py-10">
+    <div class="grid md:grid-cols-12 gap-x-8 gap-y-8 items-start">
+      <div class="md:col-span-5">
+        <div class="uppercase text-xs tracking-[2px] font-semibold text-slate-400 mb-2">GROWING TOGETHER</div>
+        <h2 class="section-header navy mb-3 md:text-[2.25rem]">Moving from solo operator to strategic partnerships.</h2>
+        <p class="text-slate-600 leading-snug text-[15px]">
+          All deals to date have been executed independently. We are now selectively seeking aligned partners 
+          to pursue larger opportunities and accelerate portfolio growth.
+        </p>
+      </div>
+
+      <div class="md:col-span-7">
+        <div class="bg-white border border-slate-100 rounded-3xl p-7">
+          <h4 class="font-semibold tracking-tight mb-3">What we look for in partners</h4>
+          
+          <div class="grid sm:grid-cols-2 gap-x-6 gap-y-5 text-sm">
+            <div class="flex gap-2.5">
+              <div class="mt-0.5 text-[#0F2942]">•</div>
+              <div>
+                <div class="font-medium">Long-term orientation</div>
+                <div class="text-slate-600 text-[13.5px] mt-0.5">Shared belief in patient capital and buy-and-hold economics.</div>
+              </div>
+            </div>
+            <div class="flex gap-2.5">
+              <div class="mt-0.5 text-[#0F2942]">•</div>
+              <div>
+                <div class="font-medium">Alignment &amp; transparency</div>
+                <div class="text-slate-600 text-[13.5px] mt-0.5">Full visibility into deal flow, underwriting, and performance.</div>
+              </div>
+            </div>
+            <div class="flex gap-2.5">
+              <div class="mt-0.5 text-[#0F2942]">•</div>
+              <div>
+                <div class="font-medium">Capital flexibility</div>
+                <div class="text-slate-600 text-[13.5px] mt-0.5">Open to joint ventures, co-GP, preferred equity, and syndications.</div>
+              </div>
+            </div>
+            <div class="flex gap-2.5">
+              <div class="mt-0.5 text-[#0F2942]">•</div>
+              <div>
+                <div class="font-medium">Complementary strengths</div>
+                <div class="text-slate-600 text-[13.5px] mt-0.5">Family offices, high-net-worth investors, and RIAs welcome.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simple Track Record / Credibility -->
+  <section class="bg-[#0F2942] text-white">
+    <div class="max-w-5xl mx-auto px-6 py-9">
+      <div class="grid md:grid-cols-3 gap-y-6 text-center md:text-left">
+        <div>
+          <div class="text-4xl font-semibold tracking-tighter mb-1">100%</div>
+          <div class="text-slate-300 text-sm tracking-wide">Principal-led acquisitions</div>
+        </div>
+        <div>
+          <div class="text-4xl font-semibold tracking-tighter mb-1">Long-term</div>
+          <div class="text-slate-300 text-sm tracking-wide">Hold periods with consistent cash flow</div>
+        </div>
+        <div>
+          <div class="text-4xl font-semibold tracking-tighter mb-1">Ready</div>
+          <div class="text-slate-300 text-sm tracking-wide">Positioned for larger deals with partners</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-5xl mx-auto px-6 py-10">
+    <div class="max-w-2xl">
+      <div class="uppercase text-xs tracking-[2px] font-semibold text-slate-400 mb-2">NEXT STEP</div>
+      <h2 class="section-header navy mb-3 md:text-[2.25rem]">Let's explore a partnership.</h2>
+      <p class="text-[15.5px] text-slate-600 mb-6">We are selectively engaging with a small number of partners for upcoming opportunities.</p>
+
+      <div class="bg-white border border-slate-100 shadow-sm rounded-3xl p-7">
+        <div class="flex flex-col sm:flex-row gap-x-4 gap-y-3 items-start sm:items-center">
+          <div>
+            <div class="text-sm text-slate-500 mb-0.5">Email us directly</div>
+            <a href="mailto:partner@tally.homes" 
+               class="text-[#0F2942] text-2xl font-semibold hover:underline break-all">partner@tally.homes</a>
+          </div>
+          <div class="sm:ml-auto pt-0.5">
+            <a href="mailto:partner@tally.homes"
+               class="inline-flex items-center gap-x-2 justify-center px-5 py-2.5 rounded-2xl bg-[#0F2942] hover:bg-[#0a1f32] text-white font-semibold text-sm transition-colors">
+              Send Email
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7V3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-5 border-t text-xs text-slate-500 leading-relaxed">
+          TallyHomes is currently focused on multifamily properties in select U.S. markets. 
+          All inquiries are reviewed personally. Please include a brief overview of your background and investment objectives.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white">
+    <div class="max-w-5xl mx-auto px-6 py-6 text-sm text-slate-500 flex flex-col md:flex-row items-start md:items-center justify-between gap-y-2">
+      <div>© <span id="year"></span> TallyHomes. All rights reserved.</div>
+      <div class="text-xs">Private real estate investments for qualified partners.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Tailwind script configuration
+    function initTailwind() {
+      document.documentElement.style.setProperty('--accent-navy', '#0F2942');
+    }
+
+    // Mobile menu toggle
+    function initMobileMenu() {
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      
+      if (!btn || !menu) return;
+
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+
+      // Close on nav link click
+      menu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menu.classList.add('hidden');
+        });
+      });
+    }
+
+    // Smooth scroll for anchor links
+    function initSmoothScroll() {
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            const navHeight = 80;
+            const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
+            window.scrollTo({ top, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+
+    // Dynamic year
+    function initYear() {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Keyboard accessibility hint (optional enhancement)
+    function initKeyboard() {
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement.tagName === 'BODY') {
+          const contact = document.getElementById('contact');
+          if (contact) {
+            e.preventDefault();
+            contact.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    }
+
+    // Boot
+    function init() {
+      initTailwind();
+      initMobileMenu();
+      initSmoothScroll();
+      initYear();
+      initKeyboard();
+      
+      // Optional: console note for developer
+      console.log('%c[TallyHomes] Static site ready. Deploy to Cloudflare Pages.', 'color:#64748b');
+    }
+
+    window.onload = init;
+  </script>
+</body>
+</html>
